@@ -2,7 +2,7 @@
 
 A lively website for my online teaching business, where I teach English and Maths to children in Grades R to 3 (about ages 5 to 9).
 
-**Live site:** https://little-learners-website-r4mn.netlify.app
+**Live site:** https://littlelearnerswithmollie.netlify.app
 
 ![Home page](images/home.png)
 
